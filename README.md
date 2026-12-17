@@ -18,7 +18,7 @@
 
 ## 👨‍💻 About Me
 
-- 💼 Full Stack Software Engineer
+- 💼 Full Stack Software Engineer working at Vinpack India Private Limited
 - 🎓 Pursuing MSc in Computer Science & Applications
 - 🏗️ Building enterprise applications and digital products
 - ☁️ Experienced in AWS and cloud deployment
