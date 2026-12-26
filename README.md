@@ -90,9 +90,22 @@
 ## 📊 GitHub Statistics
 
 <p align="center">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=Niranjan-KS&show_icons=true&theme=tokyonight" />
-  <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Niranjan-KS&layout=compact&theme=tokyonight" />
+  <img height="180em" src="https://github-stats-extended.vercel.app/api?username=Niranjan-KS&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" />
+  <img height="180em" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Niranjan-KS&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
 </p>
+
+### 🔥 Contribution Streak
+
+<p align="center">
+  <img width="70%" src="https://streak-stats.demolab.com/?user=Niranjan-KS&theme=tokyonight&hide_border=true" />
+</p>
+
+### 📅 Contribution Calendar
+
+<p align="center">
+  <img width="100%" src="https://ghchart.rshah.org/39d353/Niranjan-KS" alt="GitHub Contribution Calendar" />
+</p>
+
 
 ---
 
